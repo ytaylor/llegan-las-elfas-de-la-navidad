@@ -569,3 +569,51 @@ footer {
     border-top: 1px solid #e9eee9;
   }
 }
+
+.party-entry {
+  padding-top: 40px;
+  padding-bottom: 60px;
+}
+
+.party-entry-box {
+  max-width: 750px;
+  margin: auto;
+  padding: 45px 25px;
+  text-align: center;
+  background: white;
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  border: 2px solid #e4bd69;
+}
+
+.party-entry-box h2 {
+  margin-bottom: 15px;
+}
+
+.party-entry-box > p:not(.eyebrow) {
+  color: var(--muted);
+}
+
+.entry-price {
+  margin: 25px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.entry-price span {
+  color: var(--red);
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.entry-price small {
+  color: var(--muted);
+}
+
+.entry-note {
+  padding: 14px;
+  background: #f0e6d0;
+  border-radius: 12px;
+  font-weight: 700;
+}
